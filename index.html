@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bisagra · Estudio de diseño de producto</title>
+<meta name="description" content="Estudio de diseño de producto en Buenos Aires. Apps, design systems, sitios e identidad para startups y pymes, de la idea a producción.">
+<meta name="theme-color" content="#F4F2ED">
+<meta property="og:title" content="Bisagra · Estudio de diseño de producto">
+<meta property="og:description" content="Diseñamos productos y los llevamos a producción.">
+<meta property="og:image" content="assets/gemfit.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div style="--accent: #E04300; --dark: #191919; --on-dark: #F4F2ED; --on-dark-muted: #B3AFA7; background: #F4F2ED; color: #191919; font-family: 'Geist', system-ui, sans-serif; font-size: 16px; line-height: 1.5; -webkit-font-smoothing: antialiased;">
+
+<section style="background: #F4F2ED; color: #191919; overflow: hidden;">
+<header>
+<nav aria-label="Principal" style="max-width: 1440px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 56px); height: 80px; display: flex; align-items: center; justify-content: space-between; gap: 24px;">
+<a class="lnk" href="#top" style="display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 20px; letter-spacing: -.04em;">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><rect x="1" y="2" width="10" height="20" rx="3" fill="#E04300"></rect><rect x="13" y="2" width="10" height="20" rx="3" fill="#191919"></rect></svg>bisagra</a>
+<div class="hide-sm" style="display: flex; gap: 36px; font-size: 15px;">
+<a class="lnk" href="#servicios">Servicios y planes</a>
+<a class="lnk" href="#casos">Casos</a>
+<a class="lnk" href="#proceso">Proceso</a>
+</div>
+<a class="lnk" href="#contacto" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 20px; border-radius: 999px; background: #191919; color: #F4F2ED; font-size: 15px; font-weight: 600;">Hablemos <span aria-hidden="true">↗</span></a>
+</nav>
+</header>
+
+<div id="top" style="position: relative; max-width: 1440px; margin: 0 auto; padding: clamp(40px, 6vw, 88px) clamp(20px, 4vw, 56px) clamp(56px, 7vw, 104px); display: flex; flex-wrap: wrap; align-items: center; gap: 56px 48px;">
+<div style="flex: 1.15 1 560px; min-width: 0;">
+<p style="margin: 0 0 28px; display: inline-flex; align-items: center; gap: 10px; padding: 6px 14px 6px 10px; border-radius: 999px; background: #E9E5DC; font-size: 14px; color: #191919;"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #4ADE80; box-shadow: 0 0 0 4px rgba(74,222,128,.18);"></span>2 lugares disponibles para enero</p>
+<h1 style="margin: 0; font-weight: 600; font-size: clamp(48px, 6.6vw, 104px); line-height: .92; letter-spacing: -.06em;">Diseñamos productos y los llevamos a <span style="color: #E04300;">producción.</span></h1>
+<p style="margin: 28px 0 0; max-width: 520px; font-size: clamp(17px, 1.4vw, 20px); color: #57544E;">Estudio de diseño de producto para startups y pymes. Apps, design systems, sitios e identidad, con el mismo equipo de la idea al lanzamiento.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 36px;">
+<a class="lnk" href="#contacto" style="display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 28px; border-radius: 999px; background: #E04300; color: #F4F2ED; font-weight: 600; font-size: 18px;">Agendá una llamada <span aria-hidden="true">→</span></a>
+<a class="lnk" href="#casos" style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 28px; border-radius: 999px; border: 1px solid rgba(25,25,25,.18); font-weight: 500; font-size: 17px;">Ver casos</a>
+</div>
+<div style="margin-top: clamp(40px, 5vw, 64px); padding-top: 24px; border-top: 1px solid rgba(25,25,25,.18); display: flex; flex-wrap: wrap; gap: 20px 40px;">
+<div><p style="margin: 0; font-size: 32px; font-weight: 600; letter-spacing: -.05em; line-height: 1;">10+</p><p style="margin: 6px 0 0; font-size: 14px; color: #57544E;">años diseñando producto</p></div>
+<div><p style="margin: 0; font-size: 32px; font-weight: 600; letter-spacing: -.05em; line-height: 1;">30+</p><p style="margin: 6px 0 0; font-size: 14px; color: #57544E;">startups acompañadas</p></div>
+<div><p style="margin: 0; font-size: 32px; font-weight: 600; letter-spacing: -.05em; line-height: 1;">7</p><p style="margin: 6px 0 0; font-size: 14px; color: #57544E;">países con productos en uso</p></div>
+</div>
+</div>
+
+<button type="button" aria-pressed="false" aria-label="Dispersar las portadas de los casos" data-deck style="flex: 1 1 440px; min-width: 0; position: relative; z-index: 4; aspect-ratio: 1 / 0.92; padding: 0; border: 0; background: transparent; cursor: pointer; font: inherit; color: inherit;">
+
+<span class="deck-card" style="left: 3%; top: 30%; z-index: 1; transform: rotate(-8deg); transition-delay: 0s;"><span class="inner">
+<img src="assets/portfolio.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+<span style="position: absolute; left: 12px; top: 12px; padding: 5px 11px; border-radius: 999px; background: #191919; color: #F4F2ED; font-size: 13px; font-weight: 500;">Portfolio</span>
+</span></span>
+
+<span class="deck-card" style="left: 11%; top: 5%; z-index: 2; transform: rotate(-3deg); transition-delay: 0.09s;"><span class="inner">
+<img src="assets/wejoin.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+<span style="position: absolute; left: 12px; top: 12px; padding: 5px 11px; border-radius: 999px; background: #191919; color: #F4F2ED; font-size: 13px; font-weight: 500;">We Join</span>
+</span></span>
+
+<span class="deck-card" style="left: 31%; top: 11%; z-index: 3; transform: rotate(3deg); transition-delay: 0.18s;"><span class="inner">
+<img src="assets/tecito.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+<span style="position: absolute; left: 12px; top: 12px; padding: 5px 11px; border-radius: 999px; background: #191919; color: #F4F2ED; font-size: 13px; font-weight: 500;">Tecito</span>
+</span></span>
+
+<span class="deck-card" style="left: 33%; top: 47%; z-index: 4; transform: rotate(8deg); transition-delay: 0.27s;"><span class="inner">
+<img src="assets/gemfit.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+<span style="position: absolute; left: 12px; top: 12px; padding: 5px 11px; border-radius: 999px; background: #191919; color: #F4F2ED; font-size: 13px; font-weight: 500;">GEMfit</span>
+</span></span>
+
+</button>
+</div>
+</section>
+
+<section aria-label="Lo que hacemos" style="background: #191919; color: #F4F2ED; overflow: hidden; padding: 22px 0;">
+<div class="track-fast">
+
+<span style="display: inline-flex; align-items: center; gap: 40px; font-size: clamp(26px, 3vw, 44px); font-weight: 600; letter-spacing: -.04em; white-space: nowrap;">Producto<span aria-hidden="true" style="width: 11px; height: 11px; border-radius: 3px; background: #E04300; transform: rotate(45deg);"></span></span>
+
+<span style="display: inline-flex; align-items: center; gap: 40px; font-size: clamp(26px, 3vw, 44px); font-weight: 600; letter-spacing: -.04em; white-space: nowrap;">Design systems<span aria-hidden="true" style="width: 11px; height: 11px; border-radius: 3px; background: #E04300; transform: rotate(45deg);"></span></span>
+
+<span style="display: inline-flex; align-items: center; gap: 40px; font-size: clamp(26px, 3vw, 44px); font-weight: 600; letter-spacing: -.04em; white-space: nowrap;">Sitios<span aria-hidden="true" style="width: 11px; height: 11px; border-radius: 3px; background: #E04300; transform: rotate(45deg);"></span></span>
+
+<span style="display: inline-flex; align-items: center; gap: 40px; font-size: clamp(26px, 3vw, 44px); font-weight: 600; letter-spacing: -.04em; white-space: nowrap;">Identidad<span aria-hidden="true" style="width: 11px; height: 11px; border-radius: 3px; background: #E04300; transform: rotate(45deg);"></span></span>
+
+<span style="display: inline-flex; align-items: center; gap: 40px; font-size: clamp(26px, 3vw, 44px); font-weight: 600; letter-spacing: -.04em; white-space: nowrap;">MVP con IA<span aria-hidden="true" style="width: 11px; height: 11px; border-radius: 3px; background: #E04300; transform: rotate(45deg);"></span></span>
+
+<span style="display: inline-flex; align-items: center; gap: 40px; font-size: clamp(26px, 3vw, 44px); font-weight: 600; letter-spacing: -.04em; white-space: nowrap;">Research<span aria-hidden="true" style="width: 11px; height: 11px; border-radius: 3px; background: #E04300; transform: rotate(45deg);"></span></span>
+
+<span style="display: inline-flex; align-items: center; gap: 40px; font-size: clamp(26px, 3vw, 44px); font-weight: 600; letter-spacing: -.04em; white-space: nowrap;">Producto<span aria-hidden="true" style="width: 11px; height: 11px; border-radius: 3px; background: #E04300; transform: rotate(45deg);"></span></span>
+
+<span style="display: inline-flex; align-items: center; gap: 40px; font-size: clamp(26px, 3vw, 44px); font-weight: 600; letter-spacing: -.04em; white-space: nowrap;">Design systems<span aria-hidden="true" style="width: 11px; height: 11px; border-radius: 3px; background: #E04300; transform: rotate(45deg);"></span></span>
+
+<span style="display: inline-flex; align-items: center; gap: 40px; font-size: clamp(26px, 3vw, 44px); font-weight: 600; letter-spacing: -.04em; white-space: nowrap;">Sitios<span aria-hidden="true" style="width: 11px; height: 11px; border-radius: 3px; background: #E04300; transform: rotate(45deg);"></span></span>
+
+<span style="display: inline-flex; align-items: center; gap: 40px; font-size: clamp(26px, 3vw, 44px); font-weight: 600; letter-spacing: -.04em; white-space: nowrap;">Identidad<span aria-hidden="true" style="width: 11px; height: 11px; border-radius: 3px; background: #E04300; transform: rotate(45deg);"></span></span>
+
+<span style="display: inline-flex; align-items: center; gap: 40px; font-size: clamp(26px, 3vw, 44px); font-weight: 600; letter-spacing: -.04em; white-space: nowrap;">MVP con IA<span aria-hidden="true" style="width: 11px; height: 11px; border-radius: 3px; background: #E04300; transform: rotate(45deg);"></span></span>
+
+<span style="display: inline-flex; align-items: center; gap: 40px; font-size: clamp(26px, 3vw, 44px); font-weight: 600; letter-spacing: -.04em; white-space: nowrap;">Research<span aria-hidden="true" style="width: 11px; height: 11px; border-radius: 3px; background: #E04300; transform: rotate(45deg);"></span></span>
+
+</div>
+</section>
+
+<main>
+<section id="servicios" style="padding: clamp(56px, 7vw, 96px) clamp(12px, 2vw, 24px) 0;">
+<div style="max-width: 1416px; margin: 0 auto; background: #E9E5DC; border-radius: clamp(24px, 3vw, 40px);">
+<div id="planes" style="max-width: 1440px; margin: 0 auto; padding: clamp(64px, 8vw, 120px) clamp(20px, 3.4vw, 48px);">
+<p style="margin: 0 0 18px; font-size: 15px; font-weight: 600; color: #45433F;">Servicios y planes</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: clamp(32px, 4vw, 56px);">
+<h2 style="margin: 0; font-weight: 600; font-size: clamp(40px, 5.6vw, 88px); line-height: .95; letter-spacing: -.055em; max-width: 860px;">¿Qué etapa está atravesando tu empresa?</h2>
+<p style="margin: 0; max-width: 360px; color: #45433F; font-size: 17px;">Elegí el plan según dónde estás hoy. Cada uno combina los servicios que esa etapa necesita.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 16px; align-items: stretch;">
+
+<article class="plan" style="border-radius: 28px; padding: clamp(24px, 2.6vw, 36px); display: flex; flex-direction: column; gap: 24px; box-shadow: 0 1px 0 rgba(0,0,0,.04), 0 18px 40px -24px rgba(0,0,0,.25); background: #FFFFFF; color: #191919; border: 1px solid rgba(25,25,25,.14);">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px;">
+<span style="font-size: 14px; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: #191919; color: #FFFFFF;">Sprint</span>
+<span style="font-size: 14px; padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(25,25,25,.14); color: #67645E;">2 semanas</span>
+
+</div>
+<div>
+<h3 style="margin: 0; font-size: clamp(32px, 3vw, 44px); font-weight: 600; letter-spacing: -.055em; line-height: .98;">Validar una idea</h3>
+<p style="margin: 10px 0 0; font-size: 17px; line-height: 1.4; color: #67645E;">Un problema puntual, resuelto en dos semanas y con precio cerrado.</p>
+</div>
+<div>
+<p style="margin: 0 0 10px; font-size: 13px; font-weight: 600; letter-spacing: .02em; color: #67645E;">Tu etapa</p>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px;">
+
+<div style="display: flex; flex-direction: column; gap: 8px;"><span style="display: block; height: 8px; border-radius: 999px; overflow: hidden; background: #E9E5DC;"><span class="seg-fill" style="background: #191919;"></span></span><span style="font-size: 13px; font-weight: 600; color: #191919;">Idea</span></div>
+
+<div style="display: flex; flex-direction: column; gap: 8px;"><span style="display: block; height: 8px; border-radius: 999px; overflow: hidden; background: #E9E5DC;"><span class="seg-fill" style="background: transparent;"></span></span><span style="font-size: 13px; color: #67645E;">Lanzamiento</span></div>
+
+<div style="display: flex; flex-direction: column; gap: 8px;"><span style="display: block; height: 8px; border-radius: 999px; overflow: hidden; background: #E9E5DC;"><span class="seg-fill" style="background: transparent;"></span></span><span style="font-size: 13px; color: #67645E;">Crecimiento</span></div>
+
+</div>
+</div>
+<div>
+<p style="margin: 0 0 10px; font-size: 13px; font-weight: 600; letter-spacing: .02em; color: #67645E;">Es para vos si…</p>
+<ul class="fit" style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column;">
+
+<li style="display: flex; align-items: center; gap: 12px; padding: 12px 0; border-top: 1px solid rgba(25,25,25,.14); font-size: 16px; line-height: 1.35;"><span style="flex: 0 0 28px; height: 28px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 600; background: #E9E5DC; color: #191919;">1</span><span>Tenés una idea sin validar</span></li>
+
+<li style="display: flex; align-items: center; gap: 12px; padding: 12px 0; border-top: 1px solid rgba(25,25,25,.14); font-size: 16px; line-height: 1.35;"><span style="flex: 0 0 28px; height: 28px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 600; background: #E9E5DC; color: #191919;">2</span><span>Tu web o tu app no convierte</span></li>
+
+<li style="display: flex; align-items: center; gap: 12px; padding: 12px 0; border-top: 1px solid rgba(25,25,25,.14); font-size: 16px; line-height: 1.35;"><span style="flex: 0 0 28px; height: 28px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 600; background: #E9E5DC; color: #191919;">3</span><span>Necesitás un prototipo para inversores</span></li>
+
+</ul>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px;">
+
+<span style="font-size: 13px; padding: 6px 12px; border-radius: 8px; background: #E9E5DC;">Diagnóstico UX</span>
+
+<span style="font-size: 13px; padding: 6px 12px; border-radius: 8px; background: #E9E5DC;">MVP con IA</span>
+
+<span style="font-size: 13px; padding: 6px 12px; border-radius: 8px; background: #E9E5DC;">Landing</span>
+
+<span style="font-size: 13px; padding: 6px 12px; border-radius: 8px; background: #E9E5DC;">Research</span>
+
+</div>
+<div style="margin-top: auto; padding-top: 22px; border-top: 1px solid rgba(25,25,25,.14); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px;">
+<div><p style="margin: 0; font-size: 24px; font-weight: 600; letter-spacing: -.03em;">Desde [USD 0.000]</p><p style="margin: 4px 0 0; color: #67645E; font-size: 14px;">Precio cerrado</p></div>
+<a class="lnk" href="#contacto" style="display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 22px; border-radius: 999px; font-weight: 600; font-size: 15px; background: #191919; color: #F4F2ED;">Quiero este plan <span class="arr" aria-hidden="true">→</span></a>
+</div>
+</article>
+
+<article class="plan" style="border-radius: 28px; padding: clamp(24px, 2.6vw, 36px); display: flex; flex-direction: column; gap: 24px; box-shadow: 0 1px 0 rgba(0,0,0,.04), 0 18px 40px -24px rgba(0,0,0,.25); background: #191919; color: #F4F2ED;">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px;">
+<span style="font-size: 14px; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: #F4F2ED; color: #191919;">Proyecto</span>
+<span style="font-size: 14px; padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(244,242,237,.22); color: #B3AFA7;">4–12 semanas</span>
+<span style="margin-left: auto; font-size: 12px; font-weight: 600; padding: 6px 10px; border-radius: 999px; background: #E04300; color: #F4F2ED;">El más elegido</span>
+</div>
+<div>
+<h3 style="margin: 0; font-size: clamp(32px, 3vw, 44px); font-weight: 600; letter-spacing: -.055em; line-height: .98;">Lanzar o rediseñar</h3>
+<p style="margin: 10px 0 0; font-size: 17px; line-height: 1.4; color: #B3AFA7;">De cero a producción, con alcance, etapas y fechas acordadas.</p>
+</div>
+<div>
+<p style="margin: 0 0 10px; font-size: 13px; font-weight: 600; letter-spacing: .02em; color: #B3AFA7;">Tu etapa</p>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px;">
+
+<div style="display: flex; flex-direction: column; gap: 8px;"><span style="display: block; height: 8px; border-radius: 999px; overflow: hidden; background: #2A2A28;"><span class="seg-fill" style="background: #E04300; opacity: .45;"></span></span><span style="font-size: 13px; color: #B3AFA7;">Idea</span></div>
+
+<div style="display: flex; flex-direction: column; gap: 8px;"><span style="display: block; height: 8px; border-radius: 999px; overflow: hidden; background: #2A2A28;"><span class="seg-fill" style="background: #E04300;"></span></span><span style="font-size: 13px; font-weight: 600; color: #F4F2ED;">Lanzamiento</span></div>
+
+<div style="display: flex; flex-direction: column; gap: 8px;"><span style="display: block; height: 8px; border-radius: 999px; overflow: hidden; background: #2A2A28;"><span class="seg-fill" style="background: transparent;"></span></span><span style="font-size: 13px; color: #B3AFA7;">Crecimiento</span></div>
+
+</div>
+</div>
+<div>
+<p style="margin: 0 0 10px; font-size: 13px; font-weight: 600; letter-spacing: .02em; color: #B3AFA7;">Es para vos si…</p>
+<ul class="fit" style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column;">
+
+<li style="display: flex; align-items: center; gap: 12px; padding: 12px 0; border-top: 1px solid rgba(244,242,237,.22); font-size: 16px; line-height: 1.35;"><span style="flex: 0 0 28px; height: 28px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 600; background: #2A2A28; color: #F4F2ED;">1</span><span>Lanzás un producto con fecha</span></li>
+
+<li style="display: flex; align-items: center; gap: 12px; padding: 12px 0; border-top: 1px solid rgba(244,242,237,.22); font-size: 16px; line-height: 1.35;"><span style="flex: 0 0 28px; height: 28px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 600; background: #2A2A28; color: #F4F2ED;">2</span><span>Tu producto creció desordenado</span></li>
+
+<li style="display: flex; align-items: center; gap: 12px; padding: 12px 0; border-top: 1px solid rgba(244,242,237,.22); font-size: 16px; line-height: 1.35;"><span style="flex: 0 0 28px; height: 28px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 600; background: #2A2A28; color: #F4F2ED;">3</span><span>Necesitás diseño y también desarrollo</span></li>
+
+</ul>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px;">
+
+<span style="font-size: 13px; padding: 6px 12px; border-radius: 8px; background: #2A2A28;">Producto</span>
+
+<span style="font-size: 13px; padding: 6px 12px; border-radius: 8px; background: #2A2A28;">Design system</span>
+
+<span style="font-size: 13px; padding: 6px 12px; border-radius: 8px; background: #2A2A28;">Identidad</span>
+
+<span style="font-size: 13px; padding: 6px 12px; border-radius: 8px; background: #2A2A28;">Sitio</span>
+
+</div>
+<div style="margin-top: auto; padding-top: 22px; border-top: 1px solid rgba(244,242,237,.22); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px;">
+<div><p style="margin: 0; font-size: 24px; font-weight: 600; letter-spacing: -.03em;">Desde [USD 0.000]</p><p style="margin: 4px 0 0; color: #B3AFA7; font-size: 14px;">Por etapas</p></div>
+<a class="lnk" href="#contacto" style="display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 22px; border-radius: 999px; font-weight: 600; font-size: 15px; background: #E04300; color: #F4F2ED;">Quiero este plan <span class="arr" aria-hidden="true">→</span></a>
+</div>
+</article>
+
+<article class="plan" style="border-radius: 28px; padding: clamp(24px, 2.6vw, 36px); display: flex; flex-direction: column; gap: 24px; box-shadow: 0 1px 0 rgba(0,0,0,.04), 0 18px 40px -24px rgba(0,0,0,.25); background: #FFFFFF; color: #191919; border: 1px solid rgba(25,25,25,.14);">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px;">
+<span style="font-size: 14px; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: #191919; color: #FFFFFF;">Design partner</span>
+<span style="font-size: 14px; padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(25,25,25,.14); color: #67645E;">Mensual</span>
+
+</div>
+<div>
+<h3 style="margin: 0; font-size: clamp(32px, 3vw, 44px); font-weight: 600; letter-spacing: -.055em; line-height: .98;">Diseño cada semana</h3>
+<p style="margin: 10px 0 0; font-size: 17px; line-height: 1.4; color: #67645E;">Tu equipo de diseño por mes, sin sumar a alguien full time.</p>
+</div>
+<div>
+<p style="margin: 0 0 10px; font-size: 13px; font-weight: 600; letter-spacing: .02em; color: #67645E;">Tu etapa</p>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px;">
+
+<div style="display: flex; flex-direction: column; gap: 8px;"><span style="display: block; height: 8px; border-radius: 999px; overflow: hidden; background: #E9E5DC;"><span class="seg-fill" style="background: #191919; opacity: .45;"></span></span><span style="font-size: 13px; color: #67645E;">Idea</span></div>
+
+<div style="display: flex; flex-direction: column; gap: 8px;"><span style="display: block; height: 8px; border-radius: 999px; overflow: hidden; background: #E9E5DC;"><span class="seg-fill" style="background: #191919; opacity: .45;"></span></span><span style="font-size: 13px; color: #67645E;">Lanzamiento</span></div>
+
+<div style="display: flex; flex-direction: column; gap: 8px;"><span style="display: block; height: 8px; border-radius: 999px; overflow: hidden; background: #E9E5DC;"><span class="seg-fill" style="background: #191919;"></span></span><span style="font-size: 13px; font-weight: 600; color: #191919;">Crecimiento</span></div>
+
+</div>
+</div>
+<div>
+<p style="margin: 0 0 10px; font-size: 13px; font-weight: 600; letter-spacing: .02em; color: #67645E;">Es para vos si…</p>
+<ul class="fit" style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column;">
+
+<li style="display: flex; align-items: center; gap: 12px; padding: 12px 0; border-top: 1px solid rgba(25,25,25,.14); font-size: 16px; line-height: 1.35;"><span style="flex: 0 0 28px; height: 28px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 600; background: #E9E5DC; color: #191919;">1</span><span>Ya tenés usuarios y producto en marcha</span></li>
+
+<li style="display: flex; align-items: center; gap: 12px; padding: 12px 0; border-top: 1px solid rgba(25,25,25,.14); font-size: 16px; line-height: 1.35;"><span style="flex: 0 0 28px; height: 28px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 600; background: #E9E5DC; color: #191919;">2</span><span>Tu equipo pide pantallas todas las semanas</span></li>
+
+<li style="display: flex; align-items: center; gap: 12px; padding: 12px 0; border-top: 1px solid rgba(25,25,25,.14); font-size: 16px; line-height: 1.35;"><span style="flex: 0 0 28px; height: 28px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 600; background: #E9E5DC; color: #191919;">3</span><span>Querés un senior sin contratar</span></li>
+
+</ul>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px;">
+
+<span style="font-size: 13px; padding: 6px 12px; border-radius: 8px; background: #E9E5DC;">Producto</span>
+
+<span style="font-size: 13px; padding: 6px 12px; border-radius: 8px; background: #E9E5DC;">Design system</span>
+
+<span style="font-size: 13px; padding: 6px 12px; border-radius: 8px; background: #E9E5DC;">Research</span>
+
+</div>
+<div style="margin-top: auto; padding-top: 22px; border-top: 1px solid rgba(25,25,25,.14); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px;">
+<div><p style="margin: 0; font-size: 24px; font-weight: 600; letter-spacing: -.03em;">[USD 0.000] / mes</p><p style="margin: 4px 0 0; color: #67645E; font-size: 14px;">Sin permanencia</p></div>
+<a class="lnk" href="#contacto" style="display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 22px; border-radius: 999px; font-weight: 600; font-size: 15px; background: #191919; color: #F4F2ED;">Quiero este plan <span class="arr" aria-hidden="true">→</span></a>
+</div>
+</article>
+
+</div>
+
+<div style="margin-top: clamp(64px, 8vw, 112px);">
+<h3 style="margin: 0 0 24px; font-size: clamp(24px, 2.4vw, 32px); font-weight: 600; letter-spacing: -.04em;">¿Necesitás algo puntual? Cada servicio también se contrata suelto.</h3>
+<ul style="list-style: none; margin: 0; padding: 0; border-top: 2px solid #191919;">
+
+<li class="svc" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 32px; padding: clamp(18px, 2vw, 26px) clamp(8px, 1.4vw, 20px); border-bottom: 1px solid rgba(25,25,25,.14); border-radius: 6px;">
+<span class="svc-n" style="width: 40px; font-size: 15px; color: #67645E; font-weight: 500;">01</span>
+<span style="flex: 1 1 340px; font-size: clamp(30px, 4vw, 60px); font-weight: 600; letter-spacing: -.055em; line-height: 1;">Diseño de producto</span>
+<span class="svc-sub" style="flex: 0 1 360px; font-size: 16px; color: #45433F;">Apps y web apps, de los flujos a la alta fidelidad, junto a tu equipo de desarrollo.</span>
+<span class="svc-sub" style="width: 110px; text-align: right; font-size: 15px; color: #67645E;">4–10 sem.</span>
+</li>
+
+<li class="svc" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 32px; padding: clamp(18px, 2vw, 26px) clamp(8px, 1.4vw, 20px); border-bottom: 1px solid rgba(25,25,25,.14); border-radius: 6px;">
+<span class="svc-n" style="width: 40px; font-size: 15px; color: #67645E; font-weight: 500;">02</span>
+<span style="flex: 1 1 340px; font-size: clamp(30px, 4vw, 60px); font-weight: 600; letter-spacing: -.055em; line-height: 1;">Design systems</span>
+<span class="svc-sub" style="flex: 0 1 360px; font-size: 16px; color: #45433F;">Tokens, componentes y guías en Figma y en código, con modo claro y oscuro.</span>
+<span class="svc-sub" style="width: 110px; text-align: right; font-size: 15px; color: #67645E;">4–8 sem.</span>
+</li>
+
+<li class="svc" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 32px; padding: clamp(18px, 2vw, 26px) clamp(8px, 1.4vw, 20px); border-bottom: 1px solid rgba(25,25,25,.14); border-radius: 6px;">
+<span class="svc-n" style="width: 40px; font-size: 15px; color: #67645E; font-weight: 500;">03</span>
+<span style="flex: 1 1 340px; font-size: clamp(30px, 4vw, 60px); font-weight: 600; letter-spacing: -.055em; line-height: 1;">Sitios y landings</span>
+<span class="svc-sub" style="flex: 0 1 360px; font-size: 16px; color: #45433F;">Webs que explican rápido qué hacés y convierten, publicadas y medidas.</span>
+<span class="svc-sub" style="width: 110px; text-align: right; font-size: 15px; color: #67645E;">2–4 sem.</span>
+</li>
+
+<li class="svc" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 32px; padding: clamp(18px, 2vw, 26px) clamp(8px, 1.4vw, 20px); border-bottom: 1px solid rgba(25,25,25,.14); border-radius: 6px;">
+<span class="svc-n" style="width: 40px; font-size: 15px; color: #67645E; font-weight: 500;">04</span>
+<span style="flex: 1 1 340px; font-size: clamp(30px, 4vw, 60px); font-weight: 600; letter-spacing: -.055em; line-height: 1;">Identidad</span>
+<span class="svc-sub" style="flex: 0 1 360px; font-size: 16px; color: #45433F;">Logo, color, tipografía y un manual corto, pensados primero para la pantalla.</span>
+<span class="svc-sub" style="width: 110px; text-align: right; font-size: 15px; color: #67645E;">2–4 sem.</span>
+</li>
+
+<li class="svc" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 32px; padding: clamp(18px, 2vw, 26px) clamp(8px, 1.4vw, 20px); border-bottom: 1px solid rgba(25,25,25,.14); border-radius: 6px;">
+<span class="svc-n" style="width: 40px; font-size: 15px; color: #67645E; font-weight: 500;">05</span>
+<span style="flex: 1 1 340px; font-size: clamp(30px, 4vw, 60px); font-weight: 600; letter-spacing: -.055em; line-height: 1;">MVP con IA</span>
+<span class="svc-sub" style="flex: 0 1 360px; font-size: 16px; color: #45433F;">Un producto que funciona, para validarlo con usuarios antes de armar un equipo.</span>
+<span class="svc-sub" style="width: 110px; text-align: right; font-size: 15px; color: #67645E;">1–3 sem.</span>
+</li>
+
+<li class="svc" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 32px; padding: clamp(18px, 2vw, 26px) clamp(8px, 1.4vw, 20px); border-bottom: 1px solid rgba(25,25,25,.14); border-radius: 6px;">
+<span class="svc-n" style="width: 40px; font-size: 15px; color: #67645E; font-weight: 500;">06</span>
+<span style="flex: 1 1 340px; font-size: clamp(30px, 4vw, 60px); font-weight: 600; letter-spacing: -.055em; line-height: 1;">Diagnóstico UX</span>
+<span class="svc-sub" style="flex: 0 1 360px; font-size: 16px; color: #45433F;">Auditamos tu producto o tu web y te damos qué arreglar primero.</span>
+<span class="svc-sub" style="width: 110px; text-align: right; font-size: 15px; color: #67645E;">1–2 sem.</span>
+</li>
+
+<li class="svc" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 32px; padding: clamp(18px, 2vw, 26px) clamp(8px, 1.4vw, 20px); border-bottom: 1px solid rgba(25,25,25,.14); border-radius: 6px;">
+<span class="svc-n" style="width: 40px; font-size: 15px; color: #67645E; font-weight: 500;">07</span>
+<span style="flex: 1 1 340px; font-size: clamp(30px, 4vw, 60px); font-weight: 600; letter-spacing: -.055em; line-height: 1;">Research</span>
+<span class="svc-sub" style="flex: 0 1 360px; font-size: 16px; color: #45433F;">Entrevistas y tests de usabilidad en la región para decidir con evidencia.</span>
+<span class="svc-sub" style="width: 110px; text-align: right; font-size: 15px; color: #67645E;">2–3 sem.</span>
+</li>
+
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section id="casos" style="max-width: 1440px; margin: 0 auto; padding: clamp(96px, 12vw, 168px) clamp(12px, 2vw, 24px) 0;">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 0 clamp(8px, 2vw, 32px) clamp(28px, 3vw, 40px);">
+<h2 style="margin: 0; font-weight: 600; font-size: clamp(40px, 5.6vw, 88px); line-height: .95; letter-spacing: -.055em;">Casos</h2>
+<span style="font-size: 15px; color: #67645E;">04 proyectos</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 24px;">
+
+<a class="lnk case" href="#casos" style="position: sticky; top: 24px; display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: stretch; box-sizing: border-box; padding: clamp(16px, 2.4vw, 32px); border-radius: clamp(24px, 3vw, 40px); background: #0B7F48; color: #FFFFFF; box-shadow: 0 -10px 40px rgba(0,0,0,.08); overflow: hidden;">
+<div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 20px; min-width: 0; padding: clamp(8px, 1.6vw, 24px);">
+<span style="display: flex; justify-content: space-between; gap: 12px; font-size: 15px; color: rgba(255,255,255,.78);"><span>01 / 04</span><span>SaaS para gimnasios</span></span>
+<h3 style="margin: auto 0 0; font-size: clamp(52px, 7vw, 112px); font-weight: 600; letter-spacing: -.065em; line-height: .88;">GEMfit</h3>
+<p style="margin: 0; max-width: 440px; font-size: 18px; line-height: 1.45; color: rgba(255,255,255,.78);">Nueva marca y un design system con modo claro y oscuro, aplicado a la web app, la app de clientes y la landing.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px;">
+
+<span style="font-size: 14px; padding: 7px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,.35);">Identidad</span>
+
+<span style="font-size: 14px; padding: 7px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,.35);">Design system</span>
+
+<span style="font-size: 14px; padding: 7px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,.35);">Producto</span>
+
+</div>
+<span style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 22px; border-radius: 999px; background: #FFFFFF; color: #0B7F48; font-weight: 600; font-size: 15px;">Ver caso <span aria-hidden="true">→</span></span>
+</div>
+<div style="flex: 1.5 1 560px; min-width: 0; aspect-ratio: 4 / 3; align-self: flex-end; margin: 0 calc(-1 * clamp(16px, 2.4vw, 32px)) calc(-1 * clamp(16px, 2.4vw, 32px)) 0; overflow: hidden; border-radius: clamp(16px, 2vw, 28px) 0 0 0;">
+<img class="zoom" src="assets/gemfit.jpg" alt="Login, rutina del día y modo oscuro de la app de GEMfit" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+</div>
+</a>
+
+<a class="lnk case" href="#casos" style="position: sticky; top: 40px; display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: stretch; box-sizing: border-box; padding: clamp(16px, 2.4vw, 32px); border-radius: clamp(24px, 3vw, 40px); background: #3B4938; color: #FFFFFF; box-shadow: 0 -10px 40px rgba(0,0,0,.08); overflow: hidden;">
+<div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 20px; min-width: 0; padding: clamp(8px, 1.6vw, 24px);">
+<span style="display: flex; justify-content: space-between; gap: 12px; font-size: 15px; color: rgba(255,255,255,.78);"><span>02 / 04</span><span>Producto propio · Salud</span></span>
+<h3 style="margin: auto 0 0; font-size: clamp(52px, 7vw, 112px); font-weight: 600; letter-spacing: -.065em; line-height: .88;">Tecito</h3>
+<p style="margin: 0; max-width: 440px; font-size: 18px; line-height: 1.45; color: rgba(255,255,255,.78);">Turnos online para profesionales de la salud, diseñado y construido con IA hasta llegar a producción.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px;">
+
+<span style="font-size: 14px; padding: 7px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,.35);">MVP con IA</span>
+
+<span style="font-size: 14px; padding: 7px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,.35);">Producto</span>
+
+<span style="font-size: 14px; padding: 7px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,.35);">Desarrollo</span>
+
+</div>
+<span style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 22px; border-radius: 999px; background: #FFFFFF; color: #3B4938; font-weight: 600; font-size: 15px;">Ver caso <span aria-hidden="true">→</span></span>
+</div>
+<div style="flex: 1.5 1 560px; min-width: 0; aspect-ratio: 4 / 3; align-self: center; border-radius: clamp(16px, 2vw, 28px); overflow: hidden;">
+<img class="zoom" src="assets/tecito.jpg" alt="Reserva de turnos en la web y agenda del profesional en el celular" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+</div>
+</a>
+
+<a class="lnk case" href="#casos" style="position: sticky; top: 56px; display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: stretch; box-sizing: border-box; padding: clamp(16px, 2.4vw, 32px); border-radius: clamp(24px, 3vw, 40px); background: #FFD146; color: #121212; box-shadow: 0 -10px 40px rgba(0,0,0,.08); overflow: hidden;">
+<div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 20px; min-width: 0; padding: clamp(8px, 1.6vw, 24px);">
+<span style="display: flex; justify-content: space-between; gap: 12px; font-size: 15px; color: rgba(18,18,18,.72);"><span>03 / 04</span><span>Marketplace de servicios</span></span>
+<h3 style="margin: auto 0 0; font-size: clamp(52px, 7vw, 112px); font-weight: 600; letter-spacing: -.065em; line-height: .88;">We Join</h3>
+<p style="margin: 0; max-width: 440px; font-size: 18px; line-height: 1.45; color: rgba(18,18,18,.72);">Un marketplace para contratar servicios del hogar, definido y llevado a un prototipo listo para validar con usuarios.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px;">
+
+<span style="font-size: 14px; padding: 7px 14px; border-radius: 999px; border: 1px solid rgba(18,18,18,.25);">Estrategia</span>
+
+<span style="font-size: 14px; padding: 7px 14px; border-radius: 999px; border: 1px solid rgba(18,18,18,.25);">Producto</span>
+
+<span style="font-size: 14px; padding: 7px 14px; border-radius: 999px; border: 1px solid rgba(18,18,18,.25);">Prototipo</span>
+
+</div>
+<span style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 22px; border-radius: 999px; background: #121212; color: #FFD146; font-weight: 600; font-size: 15px;">Ver caso <span aria-hidden="true">→</span></span>
+</div>
+<div style="flex: 1.5 1 560px; min-width: 0; aspect-ratio: 4 / 3; align-self: flex-end; margin: 0 calc(-1 * clamp(16px, 2.4vw, 32px)) calc(-1 * clamp(16px, 2.4vw, 32px)) 0; overflow: hidden; border-radius: clamp(16px, 2vw, 28px) 0 0 0;">
+<img class="zoom" src="assets/wejoin.jpg" alt="Pantallas de la app de We Join" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+</div>
+</a>
+
+<a class="lnk case" href="#casos" style="position: sticky; top: 72px; display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: stretch; box-sizing: border-box; padding: clamp(16px, 2.4vw, 32px); border-radius: clamp(24px, 3vw, 40px); background: #121212; color: #FFFFFF; box-shadow: 0 -10px 40px rgba(0,0,0,.08); overflow: hidden;">
+<div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 20px; min-width: 0; padding: clamp(8px, 1.6vw, 24px);">
+<span style="display: flex; justify-content: space-between; gap: 12px; font-size: 15px; color: rgba(255,255,255,.78);"><span>04 / 04</span><span>Sitio web · Bilingüe</span></span>
+<h3 style="margin: auto 0 0; font-size: clamp(52px, 7vw, 112px); font-weight: 600; letter-spacing: -.065em; line-height: .88;">Portfolio</h3>
+<p style="margin: 0; max-width: 440px; font-size: 18px; line-height: 1.45; color: rgba(255,255,255,.78);">Un sitio con formato de diario digital, en inglés y español, diseñado, construido y publicado por el estudio.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px;">
+
+<span style="font-size: 14px; padding: 7px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,.35);">Sitio web</span>
+
+<span style="font-size: 14px; padding: 7px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,.35);">Diseño editorial</span>
+
+<span style="font-size: 14px; padding: 7px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,.35);">Desarrollo</span>
+
+</div>
+<span style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 22px; border-radius: 999px; background: #FFFFFF; color: #121212; font-weight: 600; font-size: 15px;">Ver caso <span aria-hidden="true">→</span></span>
+</div>
+<div style="flex: 1.5 1 560px; min-width: 0; aspect-ratio: 4 / 3; align-self: flex-end; margin: 0 calc(-1 * clamp(16px, 2.4vw, 32px)) calc(-1 * clamp(16px, 2.4vw, 32px)) 0; overflow: hidden; border-radius: clamp(16px, 2vw, 28px) 0 0 0;">
+<img class="zoom" src="assets/portfolio.jpg" alt="Home del portfolio en escritorio y la página del caso Tecito en el celular" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+</div>
+</a>
+
+</div>
+</section>
+
+<section id="proceso" style="margin-top: clamp(64px, 8vw, 112px);">
+<div style="max-width: 1440px; margin: 0 auto; padding: clamp(80px, 10vw, 144px) clamp(20px, 4vw, 56px);">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: clamp(40px, 5vw, 72px);">
+<h2 style="margin: 0; font-weight: 600; font-size: clamp(40px, 5.6vw, 88px); line-height: .95; letter-spacing: -.055em; max-width: 860px;">De la idea a producción en cuatro pasos.</h2>
+<p style="margin: 0; max-width: 380px; color: #45433F; font-size: 17px;">Somos un estudio chico a propósito: quien diseña tu producto es quien está en cada reunión.</p>
+</div>
+<ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 12px;">
+
+<li style="display: flex; flex-direction: column; gap: 12px; background: #E9E5DC; border-radius: 22px; padding: 28px; min-height: 300px;">
+<span style="font-size: clamp(56px, 5.6vw, 88px); font-weight: 600; letter-spacing: -.06em; line-height: .9;">01</span>
+<span style="margin-top: auto; font-size: 26px; font-weight: 600; letter-spacing: -.035em;">Diagnóstico</span>
+<span style="color: #45433F;">Entendemos el negocio, los usuarios y lo que ya existe.</span>
+<span style="font-size: 14px; color: #67645E; border-top: 1px solid rgba(25,25,25,.14); padding-top: 12px;">Semana 1</span>
+</li>
+
+<li style="display: flex; flex-direction: column; gap: 12px; background: #E9E5DC; border-radius: 22px; padding: 28px; min-height: 300px;">
+<span style="font-size: clamp(56px, 5.6vw, 88px); font-weight: 600; letter-spacing: -.06em; line-height: .9;">02</span>
+<span style="margin-top: auto; font-size: 26px; font-weight: 600; letter-spacing: -.035em;">Definición</span>
+<span style="color: #45433F;">Flujos, prioridades y qué entra en la primera versión.</span>
+<span style="font-size: 14px; color: #67645E; border-top: 1px solid rgba(25,25,25,.14); padding-top: 12px;">Semanas 2–3</span>
+</li>
+
+<li style="display: flex; flex-direction: column; gap: 12px; background: #E9E5DC; border-radius: 22px; padding: 28px; min-height: 300px;">
+<span style="font-size: clamp(56px, 5.6vw, 88px); font-weight: 600; letter-spacing: -.06em; line-height: .9;">03</span>
+<span style="margin-top: auto; font-size: 26px; font-weight: 600; letter-spacing: -.035em;">Diseño</span>
+<span style="color: #45433F;">Alta fidelidad sobre un sistema, probada con usuarios.</span>
+<span style="font-size: 14px; color: #67645E; border-top: 1px solid rgba(25,25,25,.14); padding-top: 12px;">Semanas 3–8</span>
+</li>
+
+<li style="display: flex; flex-direction: column; gap: 12px; background: #E9E5DC; border-radius: 22px; padding: 28px; min-height: 300px;">
+<span style="font-size: clamp(56px, 5.6vw, 88px); font-weight: 600; letter-spacing: -.06em; line-height: .9;">04</span>
+<span style="margin-top: auto; font-size: 26px; font-weight: 600; letter-spacing: -.035em;">Producción</span>
+<span style="color: #45433F;">Acompañamos el desarrollo y medimos qué pasa al lanzar.</span>
+<span style="font-size: 14px; color: #67645E; border-top: 1px solid rgba(25,25,25,.14); padding-top: 12px;">Continuo</span>
+</li>
+
+</ol>
+</div>
+</section>
+
+</main>
+</div>
+
+<div style="--accent: #E04300; --dark: #191919; --on-dark: #F4F2ED; --on-dark-muted: #B3AFA7; background: #F4F2ED; color: #191919; font-family: 'Geist', system-ui, sans-serif; font-size: 16px; line-height: 1.5; -webkit-font-smoothing: antialiased;">
+
+<main>
+<section id="faq" style="max-width: 1440px; margin: 0 auto; padding: clamp(112px, 13vw, 184px) clamp(20px, 4vw, 56px) 0;">
+<div style="display: flex; flex-wrap: wrap; gap: 40px 80px;">
+<h2 style="flex: 1 1 320px; margin: 0; font-weight: 600; font-size: clamp(40px, 5.6vw, 88px); line-height: .95; letter-spacing: -.055em;">Preguntas</h2>
+<div style="flex: 999 1 600px; min-width: 0; border-top: 2px solid #191919;">
+
+<details style="border-bottom: 1px solid rgba(25,25,25,.14); padding: 26px 0;">
+<summary style="cursor: pointer; font-size: clamp(19px, 1.6vw, 23px); font-weight: 500; letter-spacing: -.025em;">¿Cuánto tarda un proyecto?</summary>
+<p style="margin: 14px 0 0; max-width: 640px; color: #45433F; font-size: 17px;">Una landing o un diagnóstico, de una a cuatro semanas. Un producto o un design system, de cuatro a doce. Después de la primera llamada te damos una fecha concreta.</p>
+</details>
+
+<details style="border-bottom: 1px solid rgba(25,25,25,.14); padding: 26px 0;">
+<summary style="cursor: pointer; font-size: clamp(19px, 1.6vw, 23px); font-weight: 500; letter-spacing: -.025em;">¿Trabajan con mi equipo de desarrollo?</summary>
+<p style="margin: 14px 0 0; max-width: 640px; color: #45433F; font-size: 17px;">Sí, es lo más común. Si no tenés equipo, también podemos construir y publicar nosotros.</p>
+</details>
+
+<details style="border-bottom: 1px solid rgba(25,25,25,.14); padding: 26px 0;">
+<summary style="cursor: pointer; font-size: clamp(19px, 1.6vw, 23px); font-weight: 500; letter-spacing: -.025em;">¿Cómo usan la IA?</summary>
+<p style="margin: 14px 0 0; max-width: 640px; color: #45433F; font-size: 17px;">Para investigar, prototipar y construir más rápido. Las decisiones de diseño las tomamos con vos.</p>
+</details>
+
+<details style="border-bottom: 1px solid rgba(25,25,25,.14); padding: 26px 0;">
+<summary style="cursor: pointer; font-size: clamp(19px, 1.6vw, 23px); font-weight: 500; letter-spacing: -.025em;">¿Facturan al exterior?</summary>
+<p style="margin: 14px 0 0; max-width: 640px; color: #45433F; font-size: 17px;">[Completar: moneda, medios de pago y tipo de factura.]</p>
+</details>
+
+<details style="border-bottom: 1px solid rgba(25,25,25,.14); padding: 26px 0;">
+<summary style="cursor: pointer; font-size: clamp(19px, 1.6vw, 23px); font-weight: 500; letter-spacing: -.025em;">¿Qué necesito para empezar?</summary>
+<p style="margin: 14px 0 0; max-width: 640px; color: #45433F; font-size: 17px;">Una llamada de 30 minutos. En 48 horas te mandamos alcance, plazos y precio.</p>
+</details>
+
+</div>
+</div>
+</section>
+</main>
+
+<footer id="contacto" style="margin-top: clamp(112px, 13vw, 184px); background: #191919; color: #F4F2ED; overflow: hidden;">
+<div style="max-width: 1440px; margin: 0 auto; padding: clamp(72px, 9vw, 128px) clamp(20px, 4vw, 56px) 0;">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 40px;">
+<div style="flex: 1 1 560px;">
+<p style="margin: 0 0 20px; display: inline-flex; align-items: center; gap: 10px; font-size: 15px; color: #B3AFA7;"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #4ADE80;"></span>Respondemos en menos de 24 horas hábiles</p>
+<h2 style="margin: 0; font-weight: 600; font-size: clamp(52px, 8vw, 132px); line-height: .88; letter-spacing: -.07em;">¿Tenés un proyecto? <span style="color: #E04300;">Hablemos.</span></h2>
+</div>
+<div style="flex: 0 1 380px; display: flex; flex-direction: column; gap: 10px;">
+<a class="lnk" href="#contacto" style="display: inline-flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 64px; padding: 0 28px; border-radius: 999px; background: #E04300; color: #F4F2ED; font-weight: 600; font-size: 18px;">Agendá una llamada de 30 min <span aria-hidden="true">→</span></a>
+<a class="lnk" href="#contacto" style="display: inline-flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 64px; padding: 0 28px; border-radius: 999px; border: 1px solid rgba(244,242,237,.22); font-weight: 500; font-size: 18px;">Escribinos por WhatsApp <span aria-hidden="true">↗</span></a>
+</div>
+</div>
+
+<div style="margin-top: clamp(64px, 8vw, 112px); padding-top: 40px; border-top: 1px solid rgba(244,242,237,.22); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 40px 32px;">
+<div style="display: flex; flex-direction: column; gap: 10px;">
+<span style="font-size: 14px; color: #B3AFA7;">Email</span>
+<a class="lnk" href="#contacto" style="font-size: clamp(20px, 1.8vw, 26px); font-weight: 500; letter-spacing: -.03em;">hola@bisagra.studio</a>
+<span style="font-size: 14px; color: #B3AFA7; margin-top: 12px;">Base</span>
+<span style="font-size: 16px;">Buenos Aires, Argentina<br>Trabajamos en remoto · GMT-3</span>
+</div>
+<nav aria-label="Estudio" style="display: flex; flex-direction: column; gap: 10px; font-size: 16px;">
+<span style="font-size: 14px; color: #B3AFA7;">Estudio</span>
+<a class="lnk" href="#servicios">Servicios y planes</a><a class="lnk" href="#casos">Casos</a><a class="lnk" href="#proceso">Proceso</a><a class="lnk" href="#faq">Preguntas</a>
+</nav>
+<nav aria-label="Casos" style="display: flex; flex-direction: column; gap: 10px; font-size: 16px;">
+<span style="font-size: 14px; color: #B3AFA7;">Casos</span>
+<a class="lnk" href="#casos">GEMfit</a><a class="lnk" href="#casos">Tecito</a><a class="lnk" href="#casos">We Join</a><a class="lnk" href="#casos">Portfolio</a>
+</nav>
+<nav aria-label="Redes" style="display: flex; flex-direction: column; gap: 10px; font-size: 16px;">
+<span style="font-size: 14px; color: #B3AFA7;">Seguinos</span>
+<a class="lnk" href="#top">LinkedIn ↗</a><a class="lnk" href="#top">Instagram ↗</a><a class="lnk" href="#top">Behance ↗</a>
+</nav>
+</div>
+</div>
+<p aria-hidden="true" style="margin: clamp(56px, 7vw, 96px) 0 0; padding: 0 clamp(12px, 2vw, 24px); font-size: 23.5vw; font-weight: 700; letter-spacing: -.075em; line-height: .74; white-space: nowrap; text-align: center; color: #E04300;">bisagra</p>
+<div style="background: #191919; position: relative;">
+<div style="max-width: 1440px; margin: 0 auto; padding: 24px clamp(20px, 4vw, 56px) 28px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; font-size: 14px; color: #B3AFA7;">
+<span>© 2026 Bisagra · Estudio de diseño de producto</span>
+<span>Diseñado y construido por el estudio</span>
+<a class="lnk" href="#top" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid rgba(244,242,237,.22); color: #F4F2ED;">Volver arriba <span aria-hidden="true">↑</span></a>
+</div>
+</div>
+</footer>
+</div>
+<script src="main.js" defer></script>
+</body>
+</html>
