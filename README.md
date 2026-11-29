@@ -9,7 +9,6 @@ Sitio estático (HTML, CSS y JS sin dependencias). Se publica en Vercel sin conf
 
 ## Pendiente antes de publicar
 
-- Precios de los planes (`[USD 0.000]`).
 - Número de WhatsApp, email y dominio definitivos.
 - Confirmar las respuestas de Preguntas sobre facturación al exterior y sobre de quién son los diseños y el código.
 - Nombre del estudio (Bisagra es provisorio).
