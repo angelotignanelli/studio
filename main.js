@@ -138,7 +138,11 @@
       try { sessionStorage.setItem(KEY, JSON.stringify(data)); } catch (err) {}
       a.setAttribute('data-on', a.getAttribute('data-on') === 'es' ? 'en' : 'es');
       if (!('onpagereveal' in window)) setTimeout(function () { document.documentElement.classList.add('leaving'); }, 120);
-      setTimeout(function () { location.href = a.href; }, 240);
+      // navega recién cuando la bolita terminó de llegar al otro idioma: así queda quieta ahí
+      var thumb = a.querySelector('.lang-thumb'), gone = false;
+      var go = function () { if (gone) return; gone = true; location.href = a.href; };
+      if (thumb) thumb.addEventListener('transitionend', go, { once: true });
+      setTimeout(go, 360);
     });
   });
   var raw = null;

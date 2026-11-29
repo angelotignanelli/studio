@@ -66,8 +66,9 @@ a{color:inherit}a:not(.case):hover{opacity:.85}
 .lang-sw[data-on="es"] .lang-es,.lang-sw[data-on="en"] .lang-en{color:var(--on)}
 .lang-thumb{transition:transform .3s cubic-bezier(.22,1,.36,1)}
 .lang-sw[data-on="en"] .lang-thumb{transform:translateX(36px)}
-.lang-sw[data-on="es"]:hover .lang-thumb{transform:translateX(5px)}
-.lang-sw[data-on="en"]:hover .lang-thumb{transform:translateX(31px)}
+.lang-sw[data-on="es"]:hover .lang-en,.lang-sw[data-on="en"]:hover .lang-es{color:var(--on-hover,inherit)}
+.lang-thumb{view-transition-name:lang-thumb}
+.lang-sw{view-transition-name:lang-sw}
 a.lang-sw:hover{opacity:1}
 .wa{transition:background .5s ease,border-color .5s ease,color .5s ease}
 a.wa:hover{background:#25D366;border-color:#25D366 !important;color:#0B2A17;opacity:1}
@@ -97,6 +98,9 @@ html{scroll-behavior:smooth}
 body{background:#F4F2ED}
 @view-transition{navigation:auto}
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.45s;animation-timing-function:cubic-bezier(.22,1,.36,1)}
+::view-transition-group(lang-thumb),::view-transition-group(lang-sw){animation-duration:0s}
+::view-transition-old(lang-thumb),::view-transition-old(lang-sw){display:none}
+::view-transition-new(lang-thumb),::view-transition-new(lang-sw){animation:none}
 body{transition:opacity .28s ease}
 .leaving body{opacity:0}
 @keyframes pageIn{from{opacity:0}to{opacity:1}}
