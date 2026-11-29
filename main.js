@@ -52,7 +52,7 @@
     open = true;
     layout = layout || build();
     cards.forEach(function (c, i) {
-      c.style.transitionDelay = (i * 0.05) + 's';
+      c.style.transitionDelay = '0s'; // todas a la vez y a la misma velocidad
       c.style.transform = layout[i];
       c.style.zIndex = String(jitter[i].z);
     });
