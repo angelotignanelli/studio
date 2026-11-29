@@ -1,13 +1,14 @@
-// Hero: las portadas se dispersan por el hero al pasar el mouse (o al tocar)
-// y vuelven al abanico al salir del hero.
+// Hero: las portadas se dispersan por el hero al pasar el mouse (o al tocar),
+// la que tiene el mouse encima pasa al frente, y vuelven al abanico
+// apenas el mouse sale de las portadas.
 (function () {
   var zone = document.querySelector('[data-deck]');
-  var hero = document.getElementById('top');
-  if (!zone || !hero) return;
+  if (!zone) return;
   var cards = Array.prototype.slice.call(zone.querySelectorAll('.deck-card'));
   var base = cards.map(function (c) {
     return { transform: c.style.transform, z: c.style.zIndex, left: parseFloat(c.style.left), top: parseFloat(c.style.top) };
   });
+  var scatterZ = base.map(function (b) { return b.z; });
   var open = false;
   function rnd(a, b) { return a + Math.random() * (b - a); }
 
@@ -23,8 +24,10 @@
       var z = zones[i], b = base[i];
       var x = rnd(z[0], z[1]) - (b.left - 3) * 1.4;
       var y = rnd(z[2], z[3]) - (b.top - 30) * 1.6;
+      c.style.transitionDelay = (i * 0.06) + 's';
       c.style.transform = 'translate(' + x.toFixed(1) + '%, ' + y.toFixed(1) + '%) rotate(' + rnd(-14, 14).toFixed(1) + 'deg) scale(' + rnd(1.1, 1.22).toFixed(2) + ')';
-      c.style.zIndex = String(Math.ceil(rnd(1, 5)));
+      scatterZ[i] = String(Math.ceil(rnd(1, 5)));
+      c.style.zIndex = scatterZ[i];
     });
     zone.setAttribute('aria-pressed', 'true');
   }
@@ -32,11 +35,22 @@
   function gather() {
     if (!open) return;
     open = false;
-    cards.forEach(function (c, i) { c.style.transform = base[i].transform; c.style.zIndex = base[i].z; });
+    cards.forEach(function (c, i) {
+      c.style.transitionDelay = '0s';
+      c.style.transform = base[i].transform;
+      c.style.zIndex = base[i].z;
+    });
     zone.setAttribute('aria-pressed', 'false');
   }
 
+  function front(card) {
+    cards.forEach(function (c, i) { c.style.zIndex = open ? scatterZ[i] : base[i].z; });
+    card.style.zIndex = '20';
+  }
+
   zone.addEventListener('mouseenter', scatter);
+  // Las portadas están dentro de la zona: sacar el mouse de todas ellas cierra.
+  zone.addEventListener('mouseleave', gather);
   zone.addEventListener('click', function () { open ? gather() : scatter(); });
-  hero.addEventListener('mouseleave', gather);
+  cards.forEach(function (c) { c.addEventListener('mouseenter', function () { front(c); }); });
 })();
