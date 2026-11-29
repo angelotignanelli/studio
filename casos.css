@@ -33,7 +33,7 @@
 .cs-block-text{display:flex;flex-direction:column;gap:16px;max-width:520px}
 .cs-media{margin:0;border-radius:clamp(20px,2.4vw,32px);overflow:hidden}
 .cs-media img{display:block;width:100%;height:auto;transition:transform 1.6s cubic-bezier(.22,1,.36,1)}
-.cs-media:hover img{transform:scale(1.02)}
+
 .cs-media.pad{background:#FFFFFF;padding:clamp(16px,3vw,40px);box-shadow:0 2px 0 rgba(0,0,0,.03)}
 .cs-media.pad img{border-radius:8px}
 .cs-wide{margin-top:clamp(24px,3vw,40px)}
@@ -62,7 +62,7 @@
 .cs-next-text em{font-style:normal;font-size:17px;opacity:.85}
 .cs-next-img{flex:1 1 420px;align-self:flex-end;max-width:640px;margin-left:auto;border-radius:20px 0 0 0;overflow:hidden}
 .cs-next-img img{display:block;width:100%;height:auto}
-.cs-next:hover .zoom{transform:scale(1.025)}
+
 .cs-next-text em span{display:inline-block;transition:transform .7s cubic-bezier(.22,1,.36,1)}
 .cs-next:hover .cs-next-text em span{transform:translateX(8px)}
 .cs-ctx{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(32px,5vw,96px);align-items:start}
