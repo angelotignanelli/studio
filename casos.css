@@ -63,4 +63,6 @@
 .cs-next-img{flex:1 1 420px;align-self:flex-end;max-width:640px;margin-left:auto;border-radius:20px 0 0 0;overflow:hidden}
 .cs-next-img img{display:block;width:100%;height:auto}
 .cs-next:hover .zoom{transform:scale(1.025)}
+.cs-next-text em span{display:inline-block;transition:transform .7s cubic-bezier(.22,1,.36,1)}
+.cs-next:hover .cs-next-text em span{transform:translateX(8px)}
 @media (max-width:820px){.cs-block,.cs-block:nth-of-type(even){grid-template-columns:1fr}.cs-block:nth-of-type(even) .cs-block-text{order:0}.cs-f{min-width:0}}

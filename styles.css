@@ -71,6 +71,10 @@ a{color:inherit}a:not(.case):hover{opacity:.85}
 a.lang-sw:hover{opacity:1}
 .wa{transition:background .5s ease,border-color .5s ease,color .5s ease}
 a.wa:hover{background:#25D366;border-color:#25D366 !important;color:#0B2A17;opacity:1}
+.case-cta{transform-origin:left center;transition:gap .7s cubic-bezier(.22,1,.36,1),padding .7s cubic-bezier(.22,1,.36,1),transform .7s cubic-bezier(.22,1,.36,1),box-shadow .7s ease}
+.case-arr{display:inline-block;transition:transform .7s cubic-bezier(.22,1,.36,1)}
+.case:hover .case-cta{gap:16px !important;padding-right:28px !important;transform:translateY(-3px) scale(1.04);box-shadow:0 12px 24px -12px rgba(0,0,0,.45)}
+.case:hover .case-arr{transform:translateX(4px)}
 .chips{display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
 .chips span{flex:none;white-space:nowrap}
