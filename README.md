@@ -12,5 +12,4 @@ Sitio estático (HTML, CSS y JS sin dependencias). Se publica en Vercel sin conf
 - Precios de los planes (`[USD 0.000]`).
 - Número de WhatsApp, email y dominio definitivos.
 - Respuesta sobre facturación al exterior en Preguntas.
-- Confirmar "2 lugares disponibles para enero".
 - Nombre del estudio (Bisagra es provisorio).
