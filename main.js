@@ -122,6 +122,14 @@
   var KEY = 'bisagra-lang';
   var anchors = Array.prototype.slice.call(document.querySelectorAll('[id]'));
   document.querySelectorAll('a.lang-sw').forEach(function (a) {
+    // precarga la otra versión apenas el mouse o el dedo se acerca, así el cambio es inmediato
+    var pre = function () {
+      if (a._pre) return; a._pre = true;
+      var l = document.createElement('link'); l.rel = 'prefetch'; l.href = a.href; document.head.appendChild(l);
+    };
+    a.addEventListener('pointerenter', pre);
+    a.addEventListener('touchstart', pre, { passive: true });
+    a.addEventListener('focus', pre);
     a.addEventListener('click', function (e) {
       e.preventDefault();
       var cur = null;
@@ -129,8 +137,8 @@
       var data = { id: cur ? cur.id : null, off: cur ? cur.getBoundingClientRect().top : 0, y: window.scrollY };
       try { sessionStorage.setItem(KEY, JSON.stringify(data)); } catch (err) {}
       a.setAttribute('data-on', a.getAttribute('data-on') === 'es' ? 'en' : 'es');
-      if (!('onpagereveal' in window)) setTimeout(function () { document.documentElement.classList.add('leaving'); }, 200);
-      setTimeout(function () { location.href = a.href; }, 420);
+      if (!('onpagereveal' in window)) setTimeout(function () { document.documentElement.classList.add('leaving'); }, 120);
+      setTimeout(function () { location.href = a.href; }, 240);
     });
   });
   var raw = null;

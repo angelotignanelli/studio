@@ -60,9 +60,11 @@ a{color:inherit}a:not(.case):hover{opacity:.85}
 .no-intro .in-nav,.no-intro .in-1,.no-intro .in-2,.no-intro .in-3,.no-intro .in-4,.no-intro .deck-card{animation:none}
 .no-intro .rv{opacity:1;animation:none !important}
 .lang-sw{cursor:pointer}
-.lang-o{position:relative;display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;color:var(--off);transition:color .4s ease}
+.lang-o{position:relative;display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;color:var(--off);transition:color .25s ease}
+.lang-sw{transition:transform .15s ease}
+.lang-sw:active{transform:scale(.96)}
 .lang-sw[data-on="es"] .lang-es,.lang-sw[data-on="en"] .lang-en{color:var(--on)}
-.lang-thumb{transition:transform .5s cubic-bezier(.22,1,.36,1)}
+.lang-thumb{transition:transform .3s cubic-bezier(.22,1,.36,1)}
 .lang-sw[data-on="en"] .lang-thumb{transform:translateX(36px)}
 .lang-sw[data-on="es"]:hover .lang-thumb{transform:translateX(5px)}
 .lang-sw[data-on="en"]:hover .lang-thumb{transform:translateX(31px)}
