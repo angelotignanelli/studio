@@ -67,6 +67,8 @@ a{color:inherit}a:not(.case):hover{opacity:.85}
 .lang-sw[data-on="es"]:hover .lang-thumb{transform:translateX(5px)}
 .lang-sw[data-on="en"]:hover .lang-thumb{transform:translateX(31px)}
 a.lang-sw:hover{opacity:1}
+.wa{transition:background .5s ease,border-color .5s ease,color .5s ease}
+a.wa:hover{background:#25D366;border-color:#25D366 !important;color:#0B2A17;opacity:1}
 .chips{display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
 .chips span{flex:none;white-space:nowrap}
