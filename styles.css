@@ -34,6 +34,8 @@ a{color:inherit}a:not(.case):hover{opacity:.85}
 .step:hover .step-sub{color:var(--on-dark-muted,#B3AFA7) !important;border-color:rgba(255,255,255,.18) !important}
 .step-line{position:absolute;left:0;bottom:0;height:4px;width:100%;background:var(--accent,#E04300);transform:scaleX(0);transform-origin:left center;transition:transform 1.2s cubic-bezier(.22,1,.36,1)}
 .step:hover .step-line{transform:scaleX(1)}
+.step-n{transition:color .7s cubic-bezier(.22,1,.36,1)}
+.step:hover .step-n{color:var(--accent,#E04300)}
 .kit li{transition:transform .8s cubic-bezier(.22,1,.36,1),opacity .8s}
 .kit:hover li{transform:translateX(6px)}
 .kit:hover li:nth-child(2){transition-delay:.06s}.kit:hover li:nth-child(3){transition-delay:.12s}.kit:hover li:nth-child(4){transition-delay:.18s}.kit:hover li:nth-child(5){transition-delay:.24s}.kit:hover li:nth-child(6){transition-delay:.3s}
