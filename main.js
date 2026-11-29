@@ -10,31 +10,40 @@
   var open = false, timer = null, layout = null;
   function rnd(a, b) { return a + Math.random() * (b - a); }
 
-  // Centros de destino como fracción del hero (escritorio): una grilla 2 x 2 corrida, para que
-  // apenas se toquen.
-  var C = [[0.2, 0.35], [0.62, 0.31], [0.4, 0.75], [0.82, 0.71]];
-  for (var i = C.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = C[i]; C[i] = C[j]; C[j] = t; }
-  var jitter = cards.map(function () { return { x: rnd(-20, 20), y: rnd(-16, 16), r: rnd(-7, 7), s: rnd(1.38, 1.42), z: Math.ceil(rnd(1, 5)) }; });
+  // Cada portada se abre hacia su propio lado: las dos de arriba quedan arriba y las dos de
+  // abajo, abajo; cada fila se reparte a lo ancho y conserva su altura, sin salirse de la pantalla.
+  var S = 1.26;
+  var jitter = cards.map(function () { return { x: rnd(-16, 16), y: rnd(-8, 0), r: rnd(-5, 5), z: Math.ceil(rnd(1, 5)) }; });
 
   function build() {
     var hr = hero.getBoundingClientRect(), zr = zone.getBoundingClientRect();
     var narrow = hr.width < 900;
-    return cards.map(function (c, i) {
-      var cx = zr.left - hr.left + c.offsetLeft + c.offsetWidth / 2;
-      var cy = zr.top - hr.top + c.offsetTop + c.offsetHeight / 2;
-      var j = jitter[i], tx, ty, s;
-      if (narrow) {
-        // En pantallas angostas se abren dentro de la zona de las portadas.
-        tx = zr.left - hr.left + zr.width * (C[i][0] < 0.5 ? 0.3 : 0.7);
-        ty = zr.top - hr.top + zr.height * (C[i][1] < 0.5 ? 0.3 : 0.72);
-        s = 1.04;
-      } else {
-        tx = C[i][0] * hr.width + j.x;
-        ty = C[i][1] * hr.height + j.y;
-        s = j.s;
-      }
-      return 'translate(' + (tx - cx).toFixed(0) + 'px, ' + (ty - cy).toFixed(0) + 'px) rotate(' + j.r.toFixed(1) + 'deg) scale(' + s.toFixed(2) + ')';
+    var nav = hero.querySelector('nav');
+    var top = nav ? nav.getBoundingClientRect().bottom - hr.top : 80;
+    var bottom = Math.min(hr.height, window.innerHeight - hr.top);
+    var pos = cards.map(function (c, i) {
+      return { i: i, cx: zr.left - hr.left + c.offsetLeft + c.offsetWidth / 2, cy: zr.top - hr.top + c.offsetTop + c.offsetHeight / 2, h: c.offsetHeight };
     });
+    var byY = pos.slice().sort(function (a, b) { return a.cy - b.cy; });
+    var rows = [byY.slice(0, 2), byY.slice(2)];
+    var X = narrow ? [[0.3, 0.7], [0.3, 0.7]] : [[0.2, 0.6], [0.4, 0.8]];
+    var out = [];
+    rows.forEach(function (row, r) {
+      row.sort(function (a, b) { return a.cx - b.cx; }).forEach(function (p, k) {
+        var j = jitter[p.i], s = narrow ? 1.04 : S, tx, ty;
+        if (narrow) {
+          tx = zr.left - hr.left + zr.width * X[r][k];
+          ty = zr.top - hr.top + zr.height * (r ? 0.72 : 0.3);
+        } else {
+          var half = p.h * s * 0.55;
+          tx = X[r][k] * hr.width + j.x;
+          // la fila de arriba sube hasta el menú y la de abajo baja hasta el borde: se abren sin cambiar de lugar
+          ty = r ? bottom - half - 12 + j.y : top + half + 8 + j.y;
+        }
+        out[p.i] = 'translate(' + (tx - p.cx).toFixed(0) + 'px, ' + (ty - p.cy).toFixed(0) + 'px) rotate(' + j.r.toFixed(1) + 'deg) scale(' + s.toFixed(2) + ')';
+      });
+    });
+    return out;
   }
 
   function scatter() {
@@ -112,18 +121,16 @@
 (function () {
   var KEY = 'bisagra-lang';
   var anchors = Array.prototype.slice.call(document.querySelectorAll('[id]'));
-  document.querySelectorAll('a[hreflang]').forEach(function (a) {
+  document.querySelectorAll('a.lang-sw').forEach(function (a) {
     a.addEventListener('click', function (e) {
-      if (a.getAttribute('aria-current') === 'true') { e.preventDefault(); return; }
+      e.preventDefault();
       var cur = null;
       anchors.forEach(function (el) { if (el.getBoundingClientRect().top <= 120) cur = el; });
       var data = { id: cur ? cur.id : null, off: cur ? cur.getBoundingClientRect().top : 0, y: window.scrollY };
       try { sessionStorage.setItem(KEY, JSON.stringify(data)); } catch (err) {}
-      if (!('onpagereveal' in window)) {
-        e.preventDefault();
-        document.documentElement.classList.add('leaving');
-        setTimeout(function () { location.href = a.href; }, 280);
-      }
+      a.setAttribute('data-on', a.getAttribute('data-on') === 'es' ? 'en' : 'es');
+      if (!('onpagereveal' in window)) setTimeout(function () { document.documentElement.classList.add('leaving'); }, 200);
+      setTimeout(function () { location.href = a.href; }, 420);
     });
   });
   var raw = null;

@@ -57,6 +57,14 @@ a{color:inherit}a:not(.case):hover{opacity:.85}
 .js .rv.on:nth-child(2){animation-delay:.08s}.js .rv.on:nth-child(3){animation-delay:.16s}.js .rv.on:nth-child(4){animation-delay:.24s}
 .no-intro .in-nav,.no-intro .in-1,.no-intro .in-2,.no-intro .in-3,.no-intro .in-4,.no-intro .deck-card{animation:none}
 .no-intro .rv{opacity:1;animation:none !important}
+.lang-sw{cursor:pointer}
+.lang-o{position:relative;display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;color:var(--off);transition:color .4s ease}
+.lang-sw[data-on="es"] .lang-es,.lang-sw[data-on="en"] .lang-en{color:var(--on)}
+.lang-thumb{transition:transform .5s cubic-bezier(.22,1,.36,1)}
+.lang-sw[data-on="en"] .lang-thumb{transform:translateX(36px)}
+.lang-sw[data-on="es"]:hover .lang-thumb{transform:translateX(5px)}
+.lang-sw[data-on="en"]:hover .lang-thumb{transform:translateX(31px)}
+a.lang-sw:hover{opacity:1}
 .chips{display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
 .chips span{flex:none;white-space:nowrap}
