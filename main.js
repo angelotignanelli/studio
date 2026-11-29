@@ -54,7 +54,7 @@
     cards.forEach(function (c, i) {
       c.style.transitionDelay = '0s'; // todas a la vez y a la misma velocidad
       c.style.transform = layout[i];
-      c.style.zIndex = String(jitter[i].z);
+      // el orden de apilado no cambia: ninguna portada pasa al frente
     });
     zone.setAttribute('aria-pressed', 'true');
   }
