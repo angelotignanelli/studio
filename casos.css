@@ -17,7 +17,7 @@
 .cs-svcs dd span{font-size:14px;padding:6px 12px;border-radius:999px;background:#E9E5DC;white-space:nowrap}
 .cs-cover{margin:0 auto;max-width:1416px;border-radius:clamp(24px,3vw,40px);overflow:hidden;margin-inline:clamp(12px,2vw,24px)}
 @media (min-width:1464px){.cs-cover{margin-inline:auto}}
-.cs-cover img{display:block;width:100%;height:auto;max-height:86vh;object-fit:cover}
+.cs-cover img{display:block;width:100%;height:auto}
 .cs-sec{max-width:1440px;margin:0 auto;padding:clamp(80px,10vw,144px) clamp(20px,4vw,56px) 0}
 .cs-h2{margin:0 0 clamp(32px,4vw,56px);font-weight:600;font-size:clamp(40px,5.6vw,88px);line-height:.95;letter-spacing:-.055em}
 .cs-short{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
