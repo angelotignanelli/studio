@@ -1,6 +1,5 @@
-// Hero: las portadas se dispersan por el hero al pasar el mouse (o al tocar),
-// la que tiene el mouse encima pasa al frente, y vuelven al abanico
-// apenas el mouse sale de las portadas.
+// Hero: al pasar el mouse (o tocar) las portadas se reparten por todo el hero,
+// apenas superpuestas, y vuelven al abanico cuando el mouse sale de ellas.
 (function () {
   var zone = document.querySelector('[data-deck]');
   if (!zone) return;
@@ -8,26 +7,29 @@
   var base = cards.map(function (c) {
     return { transform: c.style.transform, z: c.style.zIndex, left: parseFloat(c.style.left), top: parseFloat(c.style.top) };
   });
-  var scatterZ = base.map(function (b) { return b.z; });
   var open = false;
   function rnd(a, b) { return a + Math.random() * (b - a); }
 
   function scatter() {
     if (open) return;
     open = true;
-    var zones = [[-170, -125, -62, -32], [-150, -100, 52, 88], [-70, -20, -70, -42], [-5, 24, 18, 46]];
-    for (var i = zones.length - 1; i > 0; i--) {
+    // Posiciones de destino medidas con la zona a su ancho de escritorio (tarjeta 381 x 286 px):
+    // dos portadas sobre el texto y dos a la derecha, con un poco de azar.
+    var w = zone.getBoundingClientRect().width / 595;
+    var T = [[-720, -40], [-560, 300], [-200, -20], [150, 280]];
+    for (var i = T.length - 1; i > 0; i--) {
       var j = Math.floor(Math.random() * (i + 1));
-      var t = zones[i]; zones[i] = zones[j]; zones[j] = t;
+      var t = T[i]; T[i] = T[j]; T[j] = t;
     }
     cards.forEach(function (c, i) {
-      var z = zones[i], b = base[i];
-      var x = rnd(z[0], z[1]) - (b.left - 3) * 1.4;
-      var y = rnd(z[2], z[3]) - (b.top - 30) * 1.6;
+      var b = base[i];
+      var bx = b.left * 5.95, by = b.top * 5.47;
+      var x = (T[i][0] + rnd(-30, 30) - bx) / 381 * 100;
+      var y = (T[i][1] + rnd(-25, 25) - by) / 286 * 100;
+      if (w < 0.9) { x = x * 0.35; y = y * 0.6; } // en pantallas angostas se abren menos
       c.style.transitionDelay = (i * 0.06) + 's';
-      c.style.transform = 'translate(' + x.toFixed(1) + '%, ' + y.toFixed(1) + '%) rotate(' + rnd(-14, 14).toFixed(1) + 'deg) scale(' + rnd(1.1, 1.22).toFixed(2) + ')';
-      scatterZ[i] = String(Math.ceil(rnd(1, 5)));
-      c.style.zIndex = scatterZ[i];
+      c.style.transform = 'translate(' + x.toFixed(1) + '%, ' + y.toFixed(1) + '%) rotate(' + rnd(-9, 9).toFixed(1) + 'deg) scale(' + rnd(1.04, 1.1).toFixed(2) + ')';
+      c.style.zIndex = String(Math.ceil(rnd(1, 5)));
     });
     zone.setAttribute('aria-pressed', 'true');
   }
@@ -43,14 +45,7 @@
     zone.setAttribute('aria-pressed', 'false');
   }
 
-  function front(card) {
-    cards.forEach(function (c, i) { c.style.zIndex = open ? scatterZ[i] : base[i].z; });
-    card.style.zIndex = '20';
-  }
-
   zone.addEventListener('mouseenter', scatter);
-  // Las portadas están dentro de la zona: sacar el mouse de todas ellas cierra.
   zone.addEventListener('mouseleave', gather);
   zone.addEventListener('click', function () { open ? gather() : scatter(); });
-  cards.forEach(function (c) { c.addEventListener('mouseenter', function () { front(c); }); });
 })();
