@@ -66,35 +66,40 @@
 </div>
 </section>
 
-<section class="cs-sec cs-ctx" aria-labelledby="ctx">
-<div class="cs-ctx-main rv"><h2 id="ctx" class="cs-h2">Contexto</h2><p>Tecito nació como un producto propio del estudio para responder una pregunta concreta: ¿se puede llevar un producto de la idea a producción con un equipo mínimo y agentes de IA, sin resignar diseño?</p><p>Elegimos un problema cercano: profesionales de la salud que atienden por su cuenta y llevan la agenda entre el celular, una planilla y la memoria. Cada turno es una conversación: el paciente pregunta, el profesional revisa, propone un horario y espera.</p></div>
-<aside class="cs-goals rv"><h3>Objetivos</h3><ol><li>Entender dónde se pierde el tiempo de verdad</li><li>Que reservar sea tan simple como mandar un mensaje</li><li>Probar un flujo de trabajo con IA que después podamos ofrecer</li></ol></aside>
+<section class="cs-sec cs-ctx-wrap">
+<details class="cs-ctx rv">
+<summary><span class="cs-h3">Contexto</span><span class="cs-ctx-ic" aria-hidden="true"></span></summary>
+<div class="cs-ctx-body">
+<div class="cs-ctx-main"><p>Tecito nació como un producto propio del estudio para responder una pregunta concreta: ¿se puede llevar un producto de la idea a producción con un equipo mínimo y agentes de IA, sin resignar diseño?</p><p>Elegimos un problema cercano: profesionales de la salud que atienden por su cuenta y llevan la agenda entre el celular, una planilla y la memoria. Cada turno es una conversación: el paciente pregunta, el profesional revisa, propone un horario y espera.</p></div>
+<aside class="cs-goals"><h3>Objetivos</h3><ol><li>Entender dónde se pierde el tiempo de verdad</li><li>Que reservar sea tan simple como mandar un mensaje</li><li>Probar un flujo de trabajo con IA que después podamos ofrecer</li></ol></aside>
+</div>
+</details>
 </section>
 
 <section class="cs-sec cs-ch" aria-labelledby="ch0">
 <header class="cs-ch-head rv"><p class="cs-eyebrow"><span>01</span>Producto</p><h2 id="ch0" class="cs-h2">Del problema al producto</h2><p class="cs-intro">Las decisiones que definieron Tecito salieron de escuchar a los profesionales y de probar cada versión con ellos.</p></header>
 
-<article class="cs-block">
-<div class="cs-block-text rv"><span class="cs-n">01</span><h3>El problema era contestar</h3><p>En las entrevistas vimos que el tiempo no se iba en organizar la agenda sino en la conversación alrededor de cada turno: ofrecer horarios, esperar, volver a ofrecer. El centro del producto pasó a ser un link de reservas propio de cada profesional, donde el paciente ve los horarios libres y reserva sin crear una cuenta.</p></div>
-<figure class="cs-media rv bare" style="background: #3B4938;"><img src="/assets/casos/tecito/flow.jpg" alt="Reserva de un turno en cuatro pasos desde el celular" loading="lazy"></figure>
-</article>
-<article class="cs-block">
-<div class="cs-block-text rv"><span class="cs-n">02</span><h3>Un mail en lugar de un bot</h3><p>La primera idea fue un bot de WhatsApp, pero publicarlo dependía de una verificación de Meta que iba a tardar meses. Lo cambiamos por un mail con archivo de calendario, un recordatorio 24 horas antes y un link para cancelar que libera el horario solo.</p></div>
-<figure class="cs-media rv bare" style="background: #3B4938;"><img src="/assets/casos/tecito/emails.jpg" alt="Mails de confirmación, reserva y recordatorio" loading="lazy"></figure>
-</article>
-<article class="cs-block">
-<div class="cs-block-text rv"><span class="cs-n">03</span><h3>Una agenda pensada para una persona</h3><p>Del lado del profesional, una agenda simple: los turnos del día, los próximos días y el detalle de cada paciente, sin la configuración que piden las herramientas para clínicas.</p></div>
-<figure class="cs-media rv bare" style="background: #3B4938;"><img src="/assets/casos/tecito/agenda.jpg" alt="Agenda del profesional en la web" loading="lazy"></figure>
-</article>
-
 </section>
+<div class="cs-flow">
+<figure class="cs-shot rv"><div class="cs-media" style="background: #3B4938;"><img src="/assets/casos/tecito/flow.jpg" alt="Reserva de un turno en cuatro pasos desde el celular" loading="lazy"></div>
+<figcaption class="cs-note"><h3><span class="cs-n">01</span>El problema era contestar</h3><p>En las entrevistas vimos que el tiempo no se iba en organizar la agenda sino en la conversación alrededor de cada turno: ofrecer horarios, esperar, volver a ofrecer. El centro del producto pasó a ser un link de reservas propio de cada profesional, donde el paciente ve los horarios libres y reserva sin crear una cuenta.</p></figcaption></figure>
+<figure class="cs-shot rv"><div class="cs-media" style="background: #3B4938;"><img src="/assets/casos/tecito/emails.jpg" alt="Mails de confirmación, reserva y recordatorio" loading="lazy"></div>
+<figcaption class="cs-note"><h3><span class="cs-n">02</span>Un mail en lugar de un bot</h3><p>La primera idea fue un bot de WhatsApp, pero publicarlo dependía de una verificación de Meta que iba a tardar meses. Lo cambiamos por un mail con archivo de calendario, un recordatorio 24 horas antes y un link para cancelar que libera el horario solo.</p></figcaption></figure>
+<figure class="cs-shot rv"><div class="cs-media" style="background: #3B4938;"><img src="/assets/casos/tecito/agenda.jpg" alt="Agenda del profesional en la web" loading="lazy"></div>
+<figcaption class="cs-note"><h3><span class="cs-n">03</span>Una agenda pensada para una persona</h3><p>Del lado del profesional, una agenda simple: los turnos del día, los próximos días y el detalle de cada paciente, sin la configuración que piden las herramientas para clínicas.</p></figcaption></figure>
+
+</div>
 
 <section class="cs-sec cs-ch" aria-labelledby="ch1">
 <header class="cs-ch-head rv"><p class="cs-eyebrow"><span>02</span>Cómo lo construimos</p><h2 id="ch1" class="cs-h2">Diseño y código en el mismo lugar</h2><p class="cs-intro">Claude Code escribía el código siguiendo las reglas del sistema de diseño. El proyecto vivía en GitHub y cada cambio se publicaba solo en Vercel, así que una decisión de diseño llegaba a producción en horas y se ajustaba con profesionales reales al día siguiente.</p></header>
 <div class="cs-finds"><article class="rv"><h3>Reglas escritas</h3><p>Colores, tipografía, componentes y tono quedaron en archivos que el agente lee antes de cada cambio.</p></article><article class="rv"><h3>Un sistema propio</h3><p>Paleta cálida, tipografía con serif para los títulos y componentes pensados para la reserva y la agenda.</p></article><article class="rv"><h3>Publicación continua</h3><p>Cada push a GitHub se publica solo en Vercel: no hay un paso manual entre diseñar y probar.</p></article><article class="rv"><h3>De acá sale el kit</h3><p>Lo que funcionó en Tecito es lo que hoy entregamos a los equipos: DESIGN.md, reglas para agentes, tokens y componentes.</p></article></div>
-
-<div class="cs-gal"><figure class="cs-gal-item rv wide"><div class="cs-media"><img src="/assets/casos/tecito/ds.jpg" alt="Paleta, tipografía y componentes del sistema de Tecito" loading="lazy"></div><figcaption>El sistema de Tecito: paleta cálida, Newsreader para los títulos, Inter para la interfaz y Geist Mono para horarios y datos.</figcaption></figure><figure class="cs-gal-item rv"><div class="cs-media"><img src="/assets/casos/tecito/pacientes.jpg" alt="Lista de pacientes del profesional" loading="lazy"></div><figcaption>Pacientes: cobertura, sesiones y última visita de cada uno.</figcaption></figure><figure class="cs-gal-item rv"><div class="cs-media"><img src="/assets/casos/tecito/estadisticas.jpg" alt="Estadísticas de la práctica" loading="lazy"></div><figcaption>Estadísticas: ocupación, cancelaciones y obras sociales del mes.</figcaption></figure><figure class="cs-gal-item rv wide"><div class="cs-media"><img src="/assets/casos/tecito/landing.jpg" alt="Inicio de la landing de Tecito" loading="lazy"></div><figcaption>La landing para profesionales, construida con el mismo sistema.</figcaption></figure></div>
 </section>
+<div class="cs-flow">
+
+<figure class="cs-shot rv"><div class="cs-media" style="background: #3B4938;"><img src="/assets/casos/tecito/ds.jpg" alt="Paleta, tipografía y componentes del sistema de Tecito" loading="lazy"></div><figcaption class="cs-cap">El sistema de Tecito: paleta cálida, Newsreader para los títulos, Inter para la interfaz y Geist Mono para horarios y datos.</figcaption></figure>
+<div class="cs-two"><figure class="cs-shot rv"><div class="cs-media" style="background: #3B4938;"><img src="/assets/casos/tecito/pacientes.jpg" alt="Lista de pacientes del profesional" loading="lazy"></div><figcaption class="cs-cap">Pacientes: cobertura, sesiones y última visita de cada uno.</figcaption></figure><figure class="cs-shot rv"><div class="cs-media" style="background: #3B4938;"><img src="/assets/casos/tecito/estadisticas.jpg" alt="Estadísticas de la práctica" loading="lazy"></div><figcaption class="cs-cap">Estadísticas: ocupación, cancelaciones y obras sociales del mes.</figcaption></figure></div>
+<figure class="cs-shot rv"><div class="cs-media" style="background: #3B4938;"><img src="/assets/casos/tecito/landing.jpg" alt="Inicio de la landing de Tecito" loading="lazy"></div><figcaption class="cs-cap">La landing para profesionales, construida con el mismo sistema.</figcaption></figure>
+</div>
 
 <section class="cs-sec">
 <div class="cs-kit kit rv">
