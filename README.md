@@ -1,17 +1,17 @@
 # Bisagra · sitio del estudio
 
-Sitio estático (HTML, CSS y JS sin dependencias). Se publica en Vercel sin configuración: framework "Other", sin comando de build y con la raíz del repo como carpeta de salida.
+Sitio estático publicado en https://bisagra.studio (Vercel, sin build: cada push a `main` se publica).
 
-- `index.html`: la home completa.
-- `styles.css`: estilos y animaciones.
-- `main.js`: las portadas del hero que se dispersan al pasar el mouse.
-- `assets/`: portadas de los casos (1600 × 1200).
+## Cómo se genera
 
-## Pendiente antes de publicar
+Desde los archivos del canvas (carpeta `project` con `Main.dc.html` y `Cierre.dc.html`):
 
-- Número de WhatsApp, email y dominio definitivos.
-- Confirmar las respuestas de Preguntas sobre facturación al exterior y sobre de quién son los diseños y el código.
-- Nombre del estudio (Bisagra es provisorio).
+```
+node ../canvas/build-site.js <project> .   # home ES y EN
+node ../canvas/cases.js .                    # casos
+node ../canvas/plans.js .                    # planes
+python3 ../seo/assets.py .                   # imágenes OG, íconos y variantes WebP
+node ../seo/seo.js .                         # head, JSON-LD, srcset, sitemap, robots y 404
+```
 
-## Casos de estudio
-Se generan después de la home: `node ../canvas/build-site.js <project> .` y luego `node ../canvas/cases.js .`. El contenido (ES y EN) vive en `cases.js`; las imágenes salen de `../portadas/casos.py` a `assets/casos/`.
+`seo.js` tiene los títulos y descripciones de cada página: si se suma una página, agregarla ahí.
