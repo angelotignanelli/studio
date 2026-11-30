@@ -3,8 +3,36 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/",
+      "destination": "/en/",
+      "permanent": false,
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "(US|GB|AR)"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "bisagra-lang"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|facebookexternalhit|[Pp]review|Lighthouse|Headless|Google-|WhatsApp).*"
+        }
+      ]
+    },
+    {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "www.bisagra.studio" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bisagra.studio"
+        }
+      ],
       "destination": "https://bisagra.studio/:path*",
       "permanent": true
     }
@@ -12,11 +40,21 @@
   "headers": [
     {
       "source": "/assets/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400, stale-while-revalidate=604800" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
     },
     {
       "source": "/(favicon.svg|apple-touch-icon.png|icon-512.png)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
     }
   ]
 }

@@ -136,6 +136,8 @@
       anchors.forEach(function (el) { if (el.getBoundingClientRect().top <= 120) cur = el; });
       var data = { id: cur ? cur.id : null, off: cur ? cur.getBoundingClientRect().top : 0, y: window.scrollY };
       try { sessionStorage.setItem(KEY, JSON.stringify(data)); } catch (err) {}
+      // recuerda el idioma elegido (un año): la redirección por país de Vercel lo respeta
+      document.cookie = 'bisagra-lang=' + (/^\/en\//.test(a.getAttribute('href')) ? 'en' : 'es') + '; path=/; max-age=31536000; samesite=lax';
       a.setAttribute('data-on', a.getAttribute('data-on') === 'es' ? 'en' : 'es');
       if (!('onpagereveal' in window)) setTimeout(function () { document.documentElement.classList.add('leaving'); }, 120);
       // navega recién cuando la bolita terminó de llegar al otro idioma: así queda quieta ahí
