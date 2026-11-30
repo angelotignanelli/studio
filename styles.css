@@ -82,6 +82,7 @@ a.wa:hover{background:#25D366;border-color:#25D366 !important;color:#0B2A17;opac
 .chips span{flex:none;white-space:nowrap}
 /* Celular: ajustes finos */
 @media (max-width:640px){.nav-cta{display:none !important}}
+@media (max-width:640px){.plan .pl-stage,.plan .pl-extra{display:none !important}}
 @media (max-width:640px){.hero-main{min-height:calc(100svh - 100px);display:flex;flex-direction:column;justify-content:center;padding-bottom:20px;box-sizing:border-box}}
 @media (max-width:560px){.stats{flex-wrap:nowrap !important;gap:14px !important}.stats>div{flex:1 1 0;min-width:0}.stats p:first-child{font-size:26px !important}.stats p+p{font-size:12px !important;line-height:1.3}}
 @media (max-width:640px){.svc-time{width:auto !important;text-align:left !important}.step{min-height:0 !important}.step .step-n{margin-bottom:12px}}
