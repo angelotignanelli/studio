@@ -10,7 +10,7 @@
         {
           "type": "header",
           "key": "x-vercel-ip-country",
-          "value": "(US|GB|AR)"
+          "value": "(US|GB)"
         }
       ],
       "missing": [
